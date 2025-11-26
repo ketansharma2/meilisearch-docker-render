@@ -8,7 +8,7 @@ services:
     disk:
       name: meili-data
       mountPath: /meili-data
-      sizeGB: 5
+      sizeGB: 1
     envVars:
       - key: MEILI_HTTP_ADDR
         value: 0.0.0.0:10000
